@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Faz funcionar bem no celular--> 
+    <title>Sistema de Controle de Alimentação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container"> <!-- serve para deixar bonito no css -->
+        <h1>Sistema de Controle de Alimentação</h1>
+
+        <form> <!-- onde o usuário vai colocar os dados do prato -->
+
+        <label for="prato">Nome do prato</label> <!--Onde o usuário vai digitar o nome do prato-->
+            <input type="text" id="prato" placeholder="Digite o nome do prato"> <!--onde o usuário vai digitar-->
+
+        <label for="carbo">Carboidratos (g)</label> <!--Onde o usuário vai digitar os carboidratos-->
+        <input type="number" id="carbo" placeholder="Digite os carboidratos"><!--onde o usuário vai digitar-->
+
+         <label for="proteina">Proteínas (g)</label> <!--Onde o usuário vai digitar as proteínas-->
+            <input type="number" id="proteina" placeholder="Digite as proteínas">
+
+            <label for="gordura">Gorduras (g)</label> <!--Onde o usuário vai digitar as gorduras-->
+<input type="number" id="gordura" placeholder="Digite as gorduras"><!--onde o usuário vai digitar-->
+
+         <div class="botoes"> <!-- onde ficam os botões de calcular e limpar -->
+                <button type="submit" class="btn-calcular"> <!--- onde o usuário vai clicar para calcular as calorias -->
+                    Calcular e Salvar
+                </button>
+
+        <button type="reset" class="btn-limpar"> <!--Limpa os todos os dados automaticamente-->
+                    Limpar
+                </button>
+            </div>
+
+        </form>
+
+        <div class="resultado"> <!-- onde vai aparecer o resultado do cálculo das calorias -->
+            <h2>Resultado</h2>
+            <p>Total de calorias: -- kcal</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
